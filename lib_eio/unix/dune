@@ -5,7 +5,7 @@
  (foreign_stubs
   (language c)
   (include_dirs include)
-  (names fork_action stubs cap))
+  (names fork_action stubs eio_unix_signal cap))
  (libraries eio eio.utils unix threads mtime.clock.os))
 
 (rule
